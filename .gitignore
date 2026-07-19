@@ -1,0 +1,28 @@
+# 工作目录与临时文件
+.workbuddy/
+*.log
+*.tmp
+*.bak
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python（预留，若后续加脚本工具）
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# Node（预留）
+node_modules/
